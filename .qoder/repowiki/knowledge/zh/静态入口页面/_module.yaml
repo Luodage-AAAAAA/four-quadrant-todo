@@ -1,0 +1,8 @@
+schema_version: 1
+module_path: ""
+title: 静态入口页面
+scope:
+    - index.html
+source_files: []
+depends_on: []
+related_to: []
